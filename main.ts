@@ -1,6 +1,6 @@
-// THE PALE LANE — glasshouse stealth: pale shade is safe, red cones are seen,
-// priced WAIT moves the lane, steal the $840 Moon Pear unseen. Entrypoint
-// authored for this entry; dossier caps below are the stealth bounty's own.
+// Pale mint means hidden; saturated red means a gardener is looking at you.
+// This entrypoint hands the judge the glasshouse game in game/ plus its four
+// screenshots, under the stealth bounty's own dossier caps.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
